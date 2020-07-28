@@ -1,1 +1,0 @@
-[ERB tutorial with Sinatra](https://web-intro.luontola.fi/templates/)
